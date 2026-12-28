@@ -1,0 +1,63 @@
+{
+ "demo": "obstacle",
+ "object": "cube",
+ "unaware": false,
+ "outcome": "lifted",
+ "reason": "",
+ "held": true,
+ "lowest_point_rise_mm": 220.0,
+ "min_robot_wall_mm": 13.1,
+ "wall_contact_ticks": 0,
+ "closest": [
+  "right_finger5_link4_col",
+  "obstacle_1",
+  0.46,
+  7
+ ],
+ "sim_time_s": 7.07,
+ "profile": "LEVEL",
+ "success": true,
+ "rollouts": {
+  "BASE": {
+   "reason": "ok",
+   "steps": 65,
+   "whole_body_room_deg": 0.0,
+   "fixture_or_neighbor_mm": 9.81,
+   "arm_room_deg": 2.16,
+   "torso_deg": 103.6,
+   "arm_deg": 106.2,
+   "lean_deg": 41.5,
+   "sight_mm": 67.2,
+   "tip_error_mm": 7.17
+  },
+  "LEVEL": {
+   "reason": "ok",
+   "steps": 68,
+   "whole_body_room_deg": 0.0,
+   "fixture_or_neighbor_mm": 9.88,
+   "arm_room_deg": 3.82,
+   "torso_deg": 56.8,
+   "arm_deg": 146.5,
+   "lean_deg": 12.2,
+   "sight_mm": 63.9,
+   "tip_error_mm": 6.3
+  },
+  "SOFT": {
+   "reason": "ok",
+   "steps": 66,
+   "whole_body_room_deg": 0.0,
+   "fixture_or_neighbor_mm": 9.86,
+   "arm_room_deg": 3.72,
+   "torso_deg": 88.6,
+   "arm_deg": 124.8,
+   "lean_deg": 10.5,
+   "sight_mm": 61.9,
+   "tip_error_mm": 6.68
+  }
+ },
+ "offered": [
+  "LEVEL",
+  "SOFT",
+  "BASE"
+ ]
+}

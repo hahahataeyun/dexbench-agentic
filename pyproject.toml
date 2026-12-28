@@ -1,0 +1,23 @@
+[project]
+name = "three-point-qp"
+version = "0.1.0"
+description = "RB-Y1M and Wuji 1 simulation: QP approach, dexterous grasp and carry"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+  "mujoco==3.11.0", "numpy==2.4.6", "scipy==1.17.1",
+  "trimesh==5.2.2", "rtree==1.4.1", "embreex==4.4.0.post1",
+  "osqp==1.1.3", "daqp==0.12.1", "networkx==3.6.1",
+  "imageio==2.38.2", "imageio-ffmpeg==0.8.2", "pillow==13.0.0",
+]
+[dependency-groups]
+dev = ["pytest==9.2.0"]
+[build-system]
+requires = ["uv_build>=0.8.18,<0.9.0"]
+build-backend = "uv_build"
+[tool.uv.build-backend]
+module-name = "tpg"
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+[tool.ruff]
+indent-width = 2
+line-length = 110

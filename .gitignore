@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.pkl
+*.pt
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+outputs/
+logs/
+.env
+.env.*
+MUJOCO_LOG.TXT
+.DS_Store

@@ -1,0 +1,20 @@
+{
+ "demo": "obstacle",
+ "object": "cube",
+ "unaware": true,
+ "outcome": "lifted",
+ "reason": "",
+ "held": true,
+ "lowest_point_rise_mm": 220.6,
+ "min_robot_wall_mm": -0.8,
+ "wall_contact_ticks": 751,
+ "closest": [
+  "right_finger5_link4_col",
+  "obstacle_1",
+  0.46,
+  7
+ ],
+ "sim_time_s": 17.72,
+ "profile": "BASE",
+ "success": false
+}
