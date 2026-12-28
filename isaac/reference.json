@@ -1,0 +1,45 @@
+{
+  "git": {
+    ".": "dd7630f87bf8ab34a16ee1ab12bf738836060ff8",
+    "submodule/isaaclab_arena": "59d95cc9b9adbd8560661c1fd3e0487aac4273af",
+    "submodule/isaaclab_arena/submodules/IsaacLab": "2d3ae03ede6be38d71af5698509fe8116b6b7216"
+  },
+  "usd": {
+    "apple_v01": "assets/object_library/apple_v01/usd/apple_v01.usd",
+    "apple_v04": "assets/object_library/apple_v04/usd/apple_v04.usd",
+    "apple_v05": "assets/object_library/apple_v05/usd/apple_v05.usd",
+    "r3t2": "assets/env/e1_retail/fc/integrated/views/cracker_pack_121g_c30e63a379.usda"
+  },
+  "inputs": {
+    "assets/object_library/apple_v01/usd/apple_v01.usd": "2d09c24d0706fdac8a9195d3b335d6867d540d5f44d0f6201bacb613b935593f",
+    "assets/object_library/apple_v04/usd/apple_v04.usd": "d047f7d6015508255587083c7e45792a8af0769ef27e6ac028faed873f51137a",
+    "assets/object_library/apple_v05/usd/apple_v05.usd": "9af9760e93f17a81437aa4111ecb8cc5fca593ba8285270afe8cff04a2759dbb",
+    "assets/env/e1_retail/fc/integrated/views/cracker_pack_121g_c30e63a379.usda": "1483939acde7b7833247f40126be6e5a2750a9ce79d38aebf03ee639c995ffbf",
+    "assets/embodiments/simready/rby1m_wujihand2_beta2/source/rby1m_wujihand2_beta2.urdf": "0f2c75cfb575c6b6e7ed4520a24f280c157f56af26bef33f551a1a0f9c6b695d",
+    "outputs/db_conditions/db_r3_train/dexbench_retail_e1_fc_r3t2.jsonl": "6bed010a731f9bad1d951300ce4d7c50e8202ef4afd551379317c0914a87c0c1",
+    "outputs/db_conditions/db_r1_layouts/eval/apple_pile_evaluation_s60017.json": "80374995492e2d4a434aa671d1bd1f4dd5e21dd9aaa1e93a5fe38ccf52428162",
+    "outputs/db_conditions/db_r1_layouts/eval/apple_pile_evaluation_s60018.json": "1a0fe6951d898e555a1931cf7638e47c8ac7674a220ec504345041b6b40be528",
+    "outputs/db_conditions/db_r1_layouts/eval/apple_pile_evaluation_s60019.json": "c4fb67faf5eb0f5183ad631ecb210e8abac8249c93a37a2b804160042bde2405",
+    "outputs/db_conditions/db_r1_layouts/eval/apple_pile_evaluation_s60020.json": "1532b2a8bc421050e71e1b6df9ba2a90bcabcddaa5ee867b3e7d63e90b327989"
+  },
+  "controller": {
+    "isaac/maps/r1.json": "a99d9cb41b0bf891620d65ccab87be65d484524b5e4abb281e532050354943ee",
+    "isaac/maps/r2.json": "c0f481193a33ea10c46dbd07aabe33c6c41930c9a02be7897c207d4459dde00e",
+    "dexbench/scene_obb.json": "825d8b249334d3e3fc2fd12b524d3b3e9294d970c0496c645b8413e5131916de",
+    "isaac/wuji/actuators.json": "53940729ad73388ac3e134f1bd1a05d0b3eab2b4eb730a4c78f2aed26aa389a3",
+    "assets/pinch_templates.npz": "060a8e5036f4802181b1cf0b4475ea093c478c843f290d3350e64176dc224f67",
+    "weights/v2ED_s2_1499.npz": "9da3a14af258eeb9863467a5692ff600e63bdb9b1ef37df1813f4a91518c9fd8",
+    "weights/dex_carton.npz": "46445952067a396459facf5d642c60712cae69c3d25705d2cec11384d98861fb",
+    "weights/carton_actor.npz": "c55b02a607c8eaddcdd338f81b1c5e1dc4a1197e3a50d53821197eb8b5f3140e"
+  },
+  "mesh": {
+    "apple_v01": "90ed91d5afd5e0f853a2e0d5eaa97965f9db083b166ee88bd1e417ba5f491f25",
+    "apple_v04": "5067f25f1df113a165d959b1c90a6f267adf4aba24421ce8e6f96ff2496d24c0",
+    "apple_v05": "7813c8e02170ccadd5751fbd566aa33bc28ed6568fdf9a5524a0a1ded20606b6",
+    "r3t2": "5a22ccb5dfac4a6c62d404b6071ab606368ea0f842d728d0dcb77abe03c898e2",
+    "tc2": "54cf2bda27017c0dffdabddde9b611cd8ec62d8f897b5e234ed909dd10296d1a"
+  },
+  "carton_hull": "267d599f06d37336da5e045cd728ee791239004dfcd409a539387243d892d7f7",
+  "carton_heatmap": "0d04ed66a8f7389d52c6375331393c844e2f8329a80a0f4ce2dcdcb6f4cbabf0",
+  "robot": "1564774696fbf0dd54707aabfd9e58d3c7f7fbb778a429e6d81a4f50f9128115"
+}

@@ -1,0 +1,13 @@
+--- a/dexbench/ego_view_study.py
++++ b/dexbench/ego_view_study.py
+@@ -67,8 +67,8 @@
+   if not isinstance(rows, list) or not 1 <= len(rows) <= 50:
+     raise ValueError("Use a list of 1 to 50 reach intents")
+   return [
+-    Planner(r["planner"], r.get("wrap_mm"), r.get("winner_only", False))
+-    if isinstance(r, dict) and set(r) in ({"planner"}, {"planner", "wrap_mm"}, {"planner", "winner_only"})
++    Planner(r["planner"])
++    if isinstance(r, dict) and set(r) == {"planner"}
+     else Menu(r["agent"])
+     if isinstance(r, dict) and set(r) == {"agent"}
+     else Intent.parse(r)

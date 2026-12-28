@@ -1,0 +1,148 @@
+--- a/dexbench/retail_ego_control.py
++++ b/dexbench/retail_ego_control.py
+@@ -137,10 +137,7 @@
+   plan = json.loads(os.getenv("TPG_PLAN", "{}"))
+   if not apple:
+     plan = r2_scene.edge_plan(plan, t0, [o["T"] for o in others], 0.066)
+-  band = os.getenv("TPG_QP_RAIL") == "1"
+-  plan = geometry_plan(
+-    asset, t0, plan, ground_z=height, clutter=True, fixtures=fixtures if band else (), fit_band=band
+-  )
++  plan = geometry_plan(asset, t0, plan, ground_z=height, clutter=True)
+   if apple and os.getenv("TPG_EGO_TOP_MM"):
+     # Top insertion uses the existing controller limit and its 12 mm floor guard.
+     plan["reach_overrides"]["top_insert"] = 0.001 * float(os.environ["TPG_EGO_TOP_MM"])
+@@ -264,7 +261,6 @@
+   clear_boxes,
+   *,
+   study_intent=None,
+-  neck_feedback=None,
+ ):
+   report["exit"] = "scan"
+   sup.stage("scan")
+@@ -298,24 +294,9 @@
+     for key, i in choices.items()
+   }
+   log("candidates", candidates)
+-  import ego_qp
+   from ego_view_study import Menu, attach, preferences
+ 
+-  def stage(label):
+-    phase = {"Approach": "reach", "Hand-off": "close", "Lift": "lift", "Hold": "hold"}.get(
+-      label.split(":")[0], label
+-    )
+-    sup.stage(phase)
+-    if phase == "lift" and bot.relative is None:
+-      bot.lift()
+-
+   request = study_intent if study_intent is not None else preferences(os.environ)
+-  planner = request if isinstance(request, ego_qp.Planner) else None
+-  preview = planner is not None and planner.preview
+-  if planner:
+-    report["planner"] = planner.mode
+-    report["winner_only"] = planner.winner_only
+-    request = ego_qp.PROFILES["BASE"]
+   menu = isinstance(request, Menu)
+   selection = dict(candidates=candidates)
+   offered = {k: (k, request) for k in choices}
+@@ -327,47 +308,11 @@
+ 
+       for name, index in choices.items():
+         candidates[name].update(lift_context(found, index, json.loads(os.getenv("TPG_PLAN", "{}"))))
+-  if preview:
+-    start_screen = monotonic()
+-    rollouts = report["previews"] = {}
+-    prepared = {}
+-    inv = np.linalg.inv(base)
+-    static = boxes_in_base(fixtures, inv)
+-    qa, qh, _ = read()
+-    if task == "r1" and os.getenv("TPG_EGO_APPLE_SIZE") == "1":
+-      raise ValueError("Screening requires the same mesh for preview and execution")
+-    for key, index in list(choices.items())[:2]:
+-      probe = Robot(read, command, inv @ found[index]["T"])
+-      info = {}
+-      bundle = make_pipeline(task, model, probe, base, fixtures, found, index, stage, info)
+-      prepared[key] = probe, bundle, info
+-      rollouts[key] = ego_qp.preview(
+-        bundle[0],
+-        np.r_[qa, qh[:12]],
+-        probe.target,
+-        bundle[2],
+-        static,
+-        info.get("palm_exit", False),
+-        neck_feedback,
+-        winner_only=planner.winner_only,
+-      )
+-      if rollouts[key]["order"]:
+-        break
+-    offered, motion = ego_qp.menu(rollouts, planner.mode == "agent")
+-    report["screen_s"] = monotonic() - start_screen
+-    sup.elapse(report["screen_s"])
+-    if not offered:
+-      report["exit"] = "no_feasible_motion"
+-      return
+-    menu = planner.mode == "agent"
+-    if menu:
+-      selection["motion"] = motion
+-    selection["candidates"] = {k: candidates[k] for k, _ in offered.values()}
+   sup.begin("choose", "scan00", [*offered, "STOP"], selection)
+   # Distinct styles imply distinct arm commands, so require an explicit
+   # decision before the first approach command even with just one object.
+-  predict = sprint.predict() and task == "r2" and len(offered) == 1 and not menu
+-  selected = next(iter(offered)) if predict else sup.finish(wait)
++  predict = sprint.predict() and task == "r2" and len(offered) == 1
++  selected = next(iter(choices)) if predict else sup.finish(wait)
+   report["choice"] = selected
+   if selected == "STOP":
+     report["exit"] = "agent_stop_choose"
+@@ -387,18 +332,17 @@
+     found = found.copy()
+     found[idx] = dict(found[idx], T=t0)
+     model = (MeshTarget(ycb.load(name).mesh(), name=name), model[1], model[0])
+-  if preview:
+-    bot, (pipe, boxes, c, h), info = prepared[item]
+-    report.update(info)
+-    report["motion_selected"] = next(k for k, v in ego_qp.PROFILES.items() if v == request)
+-  else:
+-    bot = Robot(read, command, np.linalg.inv(base) @ t0)
+-    pipe, boxes, c, h = make_pipeline(task, model, bot, base, fixtures, found, idx, stage, report)
+-  if planner and planner.mode != "carry":
+-    ego_qp.geometry(pipe.reach, neck_feedback, report, taper=True)
+-    if planner.wrap_mm is not None:
+-      report["wrap_mm"] = planner.wrap_mm
+-      ego_qp.narrow(pipe.reach, planner.wrap_mm)
++  bot = Robot(read, command, np.linalg.inv(base) @ t0)
++
++  def stage(label):
++    phase = {"Approach": "reach", "Hand-off": "close", "Lift": "lift", "Hold": "hold"}.get(
++      label.split(":")[0], label
++    )
++    sup.stage(phase)
++    if phase == "lift" and bot.relative is None:
++      bot.lift()
++
++  pipe, boxes, c, h = make_pipeline(task, model, bot, base, fixtures, found, idx, stage, report)
+   if request is not None:
+     report["reach_intent"] = vars(request)
+     attach(
+@@ -409,11 +353,6 @@
+       report,
+       instrument=study_intent is not None,
+     )
+-  if os.getenv("TPG_RB_LIFT_QP") == "1":
+-    from tpg.reach.lift import LiftProjection
+-
+-    pipe.lift_projection = LiftProjection(pipe.reach, boxes, dt=pipe.dt)
+-    report["lift_projection"] = pipe.lift_projection.info
+   report["planning_s"] = monotonic() - start
+   sup.elapse(report["planning_s"])
+ 
+@@ -581,8 +520,6 @@
+     m.grasp_guard = GripReserve(m, pipe.core_v2, report["reserve"])
+   else:
+     m.grasp_guard = SupportWatch()
+-  if study_intent is not None:
+-    ego_qp.instrument_carry(m, report, stable=bool(planner and planner.carry))
+   sup.stage("support")
+   for _ in range(15):
+     m.grasp_guard.observe(m, m.qa, m.qh)

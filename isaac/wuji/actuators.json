@@ -1,0 +1,184 @@
+{
+ "joint1": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 50.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "joint2": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 50.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "joint3": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 32.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "joint4": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 32.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "joint5": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 32.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "joint6": {
+  "stiffness": 9000.0,
+  "damping": 126.0,
+  "effort": 20.0,
+  "armature": 0.1,
+  "friction": 1.0
+ },
+ "right_finger1_joint1": {
+  "stiffness": 4.366656165629585,
+  "damping": 0.09802357931793584,
+  "effort": 0.4452,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger1_joint2": {
+  "stiffness": 5.54529827056518,
+  "damping": 0.08855489714250438,
+  "effort": 0.4259,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger1_joint3": {
+  "stiffness": 1.2458381496423243,
+  "damping": 0.016897667786621884,
+  "effort": 0.1888,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger1_joint4": {
+  "stiffness": 1.2554242956855528,
+  "damping": 0.016694621116077463,
+  "effort": 0.1468,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger2_joint1": {
+  "stiffness": 7.718318687890772,
+  "damping": 0.145366602088281,
+  "effort": 0.6188,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger2_joint2": {
+  "stiffness": 3.084522281646643,
+  "damping": 0.0622081871836122,
+  "effort": 0.1822,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger2_joint3": {
+  "stiffness": 4.988454229615562,
+  "damping": 0.08445265679793483,
+  "effort": 0.2251,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger2_joint4": {
+  "stiffness": 3.416930001049236,
+  "damping": 0.05572506211346092,
+  "effort": 0.217,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger3_joint1": {
+  "stiffness": 6.2950014942613555,
+  "damping": 0.14500958843010592,
+  "effort": 0.6494,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger3_joint2": {
+  "stiffness": 0.6850195714056339,
+  "damping": 0.017074753836322037,
+  "effort": 0.1827,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger3_joint3": {
+  "stiffness": 4.362623661336314,
+  "damping": 0.09768083545120508,
+  "effort": 0.2078,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger3_joint4": {
+  "stiffness": 2.3138291334930154,
+  "damping": 0.046020097120133385,
+  "effort": 0.2018,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger4_joint1": {
+  "stiffness": 6.729224544293195,
+  "damping": 0.15265822030528628,
+  "effort": 0.6389,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger4_joint2": {
+  "stiffness": 3.798600596091816,
+  "damping": 0.11590549316997935,
+  "effort": 0.1832,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger4_joint3": {
+  "stiffness": 6.063228454601851,
+  "damping": 0.15898508074711096,
+  "effort": 0.2249,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger4_joint4": {
+  "stiffness": 1.7212097109992512,
+  "damping": 0.026921668354050375,
+  "effort": 0.2044,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger5_joint1": {
+  "stiffness": 6.813755513603776,
+  "damping": 0.15574884647017523,
+  "effort": 0.6441,
+  "armature": 0.0005,
+  "friction": 0.0
+ },
+ "right_finger5_joint2": {
+  "stiffness": 3.745976350779504,
+  "damping": 0.07878874286467662,
+  "effort": 0.1798,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger5_joint3": {
+  "stiffness": 4.83343112648391,
+  "damping": 0.1138712025470128,
+  "effort": 0.2384,
+  "armature": 0.0002,
+  "friction": 0.0
+ },
+ "right_finger5_joint4": {
+  "stiffness": 2.72952114208087,
+  "damping": 0.08600136197870492,
+  "effort": 0.1866,
+  "armature": 0.0002,
+  "friction": 0.0
+ }
+}

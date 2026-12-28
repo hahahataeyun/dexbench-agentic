@@ -1,0 +1,19 @@
+--- a/dexbench/rb_native.py
++++ b/dexbench/rb_native.py
+@@ -612,7 +612,6 @@
+ 
+ 
+ class Bridge:
+-  contact_log = None
+   carry = None
+   arm_ramp = None
+   profile = None
+@@ -864,8 +863,6 @@
+       if self.arm_ramp is not None:
+         self.arm_ramp.apply(self.src.views["ctrl"])
+       advance(self.native, self.src.views, self.dst.views)
+-      if self.contact_log is not None:
+-        self.contact_log.sample(self.src.views, self.dst.views)
+     wp.capture_launch(self.graphs[-1], stream=stream)
+     if self.shadow:
+       wp.synchronize_stream(stream)

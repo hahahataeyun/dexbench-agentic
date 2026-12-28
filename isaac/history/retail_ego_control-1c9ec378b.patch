@@ -1,0 +1,57 @@
+--- a/dexbench/retail_ego_control.py
++++ b/dexbench/retail_ego_control.py
+@@ -137,10 +137,7 @@
+   plan = json.loads(os.getenv("TPG_PLAN", "{}"))
+   if not apple:
+     plan = r2_scene.edge_plan(plan, t0, [o["T"] for o in others], 0.066)
+-  band = os.getenv("TPG_QP_RAIL") == "1"
+-  plan = geometry_plan(
+-    asset, t0, plan, ground_z=height, clutter=True, fixtures=fixtures if band else (), fit_band=band
+-  )
++  plan = geometry_plan(asset, t0, plan, ground_z=height, clutter=True)
+   if apple and os.getenv("TPG_EGO_TOP_MM"):
+     # Top insertion uses the existing controller limit and its 12 mm floor guard.
+     plan["reach_overrides"]["top_insert"] = 0.001 * float(os.environ["TPG_EGO_TOP_MM"])
+@@ -314,7 +311,6 @@
+   preview = planner is not None and planner.preview
+   if planner:
+     report["planner"] = planner.mode
+-    report["winner_only"] = planner.winner_only
+     request = ego_qp.PROFILES["BASE"]
+   menu = isinstance(request, Menu)
+   selection = dict(candidates=candidates)
+@@ -349,11 +345,10 @@
+         static,
+         info.get("palm_exit", False),
+         neck_feedback,
+-        winner_only=planner.winner_only,
+       )
+       if rollouts[key]["order"]:
+         break
+-    offered, motion = ego_qp.menu(rollouts, planner.mode == "agent")
++    offered, motion = ego_qp.menu(rollouts, rollouts, planner.mode == "agent")
+     report["screen_s"] = monotonic() - start_screen
+     sup.elapse(report["screen_s"])
+     if not offered:
+@@ -396,9 +391,6 @@
+     pipe, boxes, c, h = make_pipeline(task, model, bot, base, fixtures, found, idx, stage, report)
+   if planner and planner.mode != "carry":
+     ego_qp.geometry(pipe.reach, neck_feedback, report, taper=True)
+-    if planner.wrap_mm is not None:
+-      report["wrap_mm"] = planner.wrap_mm
+-      ego_qp.narrow(pipe.reach, planner.wrap_mm)
+   if request is not None:
+     report["reach_intent"] = vars(request)
+     attach(
+@@ -409,11 +401,6 @@
+       report,
+       instrument=study_intent is not None,
+     )
+-  if os.getenv("TPG_RB_LIFT_QP") == "1":
+-    from tpg.reach.lift import LiftProjection
+-
+-    pipe.lift_projection = LiftProjection(pipe.reach, boxes, dt=pipe.dt)
+-    report["lift_projection"] = pipe.lift_projection.info
+   report["planning_s"] = monotonic() - start
+   sup.elapse(report["planning_s"])
+ 

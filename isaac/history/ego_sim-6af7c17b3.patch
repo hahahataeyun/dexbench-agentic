@@ -1,0 +1,32 @@
+--- a/dexbench/ego_sim.py
++++ b/dexbench/ego_sim.py
+@@ -204,7 +204,7 @@
+   return resets
+ 
+ 
+-def run(u, io, out, ready, base, fixtures, lib, theta, attempts, reach, kin, *, bridge=None):
++def run(u, io, out, ready, base, fixtures, lib, theta, attempts, reach, kin):
+   import time
+ 
+   import ego_control
+@@ -332,10 +332,6 @@
+ 
+     io.on_tick = judge
+     gaze = Gaze(io, kin)
+-    if bridge is not None and os.getenv("TPG_QP_CONTACT_AUDIT") == "1":
+-      from ego_contact_log import ContactLog
+-
+-      bridge.contact_log = ContactLog(bridge.native.model)
+ 
+     def camera(name, path=path, gaze=gaze, profile=profile):
+       t0 = time.monotonic()
+@@ -402,9 +398,6 @@
+           path / "trace.npz", tick=t, q=q, poses=p, cartons=names, joints=io.robot.joint_names
+         )
+     elapsed = time.monotonic() - start
+-    if bridge is not None and bridge.contact_log is not None:
+-      bridge.contact_log.save(path)
+-      bridge.contact_log = None
+     profile["actuation_and_step"] -= profile["judge"] + profile["trace"]
+     profile.update(result.get("compute_s", {}))
+     profile["remaining"] = elapsed - sum(profile.values())

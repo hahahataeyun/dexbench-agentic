@@ -1,0 +1,18 @@
+--- a/dexbench/retail_ego_control.py
++++ b/dexbench/retail_ego_control.py
+@@ -314,7 +314,6 @@
+   preview = planner is not None and planner.preview
+   if planner:
+     report["planner"] = planner.mode
+-    report["winner_only"] = planner.winner_only
+     request = ego_qp.PROFILES["BASE"]
+   menu = isinstance(request, Menu)
+   selection = dict(candidates=candidates)
+@@ -349,7 +348,6 @@
+         static,
+         info.get("palm_exit", False),
+         neck_feedback,
+-        winner_only=planner.winner_only,
+       )
+       if rollouts[key]["order"]:
+         break

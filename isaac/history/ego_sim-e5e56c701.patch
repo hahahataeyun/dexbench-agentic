@@ -1,0 +1,64 @@
+--- a/dexbench/ego_sim.py
++++ b/dexbench/ego_sim.py
+@@ -62,9 +62,6 @@
+ 
+   def angles(self):
+     return self.io.robot.data.joint_pos.torch[0].cpu().numpy()[self.idx]
+-
+-  def feedback(self):
+-    return self.angles(), self.io._target[self.idx].copy(), 0.0
+ 
+   def command(self, qa, qh):
+     if self.point is not None:
+@@ -204,7 +201,7 @@
+   return resets
+ 
+ 
+-def run(u, io, out, ready, base, fixtures, lib, theta, attempts, reach, kin, *, bridge=None):
++def run(u, io, out, ready, base, fixtures, lib, theta, attempts, reach, kin):
+   import time
+ 
+   import ego_control
+@@ -332,10 +329,6 @@
+ 
+     io.on_tick = judge
+     gaze = Gaze(io, kin)
+-    if bridge is not None and os.getenv("TPG_QP_CONTACT_AUDIT") == "1":
+-      from ego_contact_log import ContactLog
+-
+-      bridge.contact_log = ContactLog(bridge.native.model)
+ 
+     def camera(name, path=path, gaze=gaze, profile=profile):
+       t0 = time.monotonic()
+@@ -368,11 +361,6 @@
+     start = timebase["start"] = time.monotonic()
+     io.native_arm_ramp = io._arm_interpolator is not None
+     try:
+-      if os.getenv("TPG_EGO_QP") == "guarded":
+-        from ego_qp import geometry
+-
+-        qp_stats = {}
+-        geometry(reach, gaze.feedback, qp_stats, taper=False)
+       result = ego_control.solve(
+         servo_reader(io.read, lambda n=n: n[0]),
+         command,
+@@ -389,9 +377,6 @@
+         look_at,
+         supervisor=supervisor,
+       )
+-      if os.getenv("TPG_EGO_QP") == "guarded":
+-        result.update(qp_stats)
+-        reach.neck_geometry = None
+     finally:
+       io.native_arm_ramp = False
+       io.on_tick = None
+@@ -402,9 +387,6 @@
+           path / "trace.npz", tick=t, q=q, poses=p, cartons=names, joints=io.robot.joint_names
+         )
+     elapsed = time.monotonic() - start
+-    if bridge is not None and bridge.contact_log is not None:
+-      bridge.contact_log.save(path)
+-      bridge.contact_log = None
+     profile["actuation_and_step"] -= profile["judge"] + profile["trace"]
+     profile.update(result.get("compute_s", {}))
+     profile["remaining"] = elapsed - sum(profile.values())

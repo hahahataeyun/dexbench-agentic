@@ -1,0 +1,32 @@
+--- a/dexbench/ego_qp.py
++++ b/dexbench/ego_qp.py
+@@ -11,11 +11,8 @@
+ class Planner:
+   mode: str
+   wrap_mm: int | None = None
+-  winner_only: bool = False
+ 
+   def __post_init__(self):
+-    if type(self.winner_only) is not bool or (self.winner_only and self.mode != "adaptive"):
+-      raise ValueError("Only automatic selection can prune motion alternatives")
+     if self.wrap_mm is not None and (
+       self.mode != "guarded" or type(self.wrap_mm) is not int or not 12 <= self.wrap_mm <= 40
+     ):
+@@ -32,7 +29,7 @@
+     return self.mode != "approach"
+ 
+ 
+-def preview(pipe, q, target, centre, fixtures, compliant, feedback, *, winner_only=False):
++def preview(pipe, q, target, centre, fixtures, compliant, feedback):
+   """Snapshot feedback once. The virtual robot never issues commands or reads the live robot."""
+   ctrl = pipe.reach
+   sample = feedback()
+@@ -48,8 +45,6 @@
+       fixtures,
+       approach=pipe.cfg.approach,
+       overrides=pipe.cfg.approach_overrides,
+-      winner_only=winner_only,
+-      compliant_lift=compliant,
+     )
+   finally:
+     ctrl.neck_geometry = None

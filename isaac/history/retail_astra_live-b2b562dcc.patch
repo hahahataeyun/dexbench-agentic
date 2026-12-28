@@ -1,0 +1,15 @@
+--- a/scripts/retail_astra_live.py
++++ b/scripts/retail_astra_live.py
+@@ -47,11 +47,7 @@
+   def start(agent):
+     info = agent.new()
+     prompt = instructions(
+-      item,
+-      bool(
+-        os.getenv("TPG_REACH_PRIORITY")
+-        or any(k in os.getenv("TPG_REACH_STUDY", "") for k in ('"agent"', '"planner"'))
+-      ),
++      item, bool(os.getenv("TPG_REACH_PRIORITY") or '"agent"' in os.getenv("TPG_REACH_STUDY", ""))
+     )
+     if agent.query(prompt) != "READY" or info["serviceTier"] != "priority":
+       raise ValueError("Wrong robot agent configuration")

@@ -1,0 +1,41 @@
+--- a/dexbench/retail_ego_sim.py
++++ b/dexbench/retail_ego_sim.py
+@@ -31,8 +31,8 @@
+   if raw:
+     from ego_view_study import preferences
+ 
+-    if task not in ("r1", "r2") or mode != "solve" or os.getenv("TPG_EGO_PRIME_PHYSICS") != "1":
+-      raise ValueError("Reach study requires the R1/R2 solve and reset path")
++    if task != "r2" or mode != "solve" or os.getenv("TPG_EGO_PRIME_PHYSICS") != "1":
++      raise ValueError("Reach study requires the R2 solve and reset path")
+     intents = preferences(os.environ)
+   else:
+     intents = [None]
+@@ -189,10 +189,6 @@
+     score_state(u, path / "initial.json", names)
+     if bridge is None:
+       bridge = install(io, out, lambda *msg: print(*msg, flush=True))
+-    if os.getenv("TPG_QP_CONTACT_AUDIT") == "1":
+-      from ego_contact_log import ContactLog
+-
+-      bridge.contact_log = ContactLog(bridge.native.model)
+     wait()  # Prime the interpolation history with one native command at rest.
+     io.native_arm_ramp = True
+     setup = time.monotonic() - started
+@@ -210,7 +206,6 @@
+       model,
+       clear_boxes,
+       study_intent=intent,
+-      neck_feedback=gaze.feedback,
+     )
+   except EndOfTrial:
+     state["stopped_on_judge"] = True
+@@ -219,8 +214,6 @@
+     io.native_arm_ramp = False
+     if bridge is not None:
+       bridge.restore()
+-  if bridge.contact_log is not None:
+-    bridge.contact_log.save(path)
+   score_state(u, path / "judge.json", names)
+   if trace:
+     ts, q, p = zip(*trace, strict=True)

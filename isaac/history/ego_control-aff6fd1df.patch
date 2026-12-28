@@ -1,0 +1,13 @@
+--- a/dexbench/ego_control.py
++++ b/dexbench/ego_control.py
+@@ -611,10 +611,6 @@
+   m.hold(None, qa, qh, q_pre, squeeze=0.0)
+   go = movement(m, result, supervisor)
+   m.grasp_guard = SupportWatch()
+-  if os.getenv("TPG_EGO_QP") in ("baseline", "guarded"):
+-    from ego_qp import instrument_carry
+-
+-    instrument_carry(m, result, stable=os.getenv("TPG_EGO_QP") == "guarded")
+   current = robot.tracked_pose()[0]
+   lift = current.copy()
+   lift[2, 3] = 1.156

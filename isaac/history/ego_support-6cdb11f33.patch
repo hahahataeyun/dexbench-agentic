@@ -1,0 +1,48 @@
+--- a/dexbench/ego_support.py
++++ b/dexbench/ego_support.py
+@@ -69,45 +69,3 @@
+     cmd = np.clip(cmd, q - self.lead, q + self.lead)
+     mover.qh[:12] = np.where(self.active, cmd, self.base)
+     self.info["peak_bias_rad"] = max(self.info["peak_bias_rad"], float(np.max(abs(self.bias))))
+-
+-
+-class StabilityWatch:
+-  """Add transient risk on loss of opposing load relative to a slow envelope.
+-
+-  The wrapped guard remains responsible for the hand and hard stop. Only
+-  the existing QP's velocity, rotation and acceleration requests are scaled.
+-  """
+-
+-  def __init__(self, guard, report):
+-    self.guard = guard
+-    self.report = report
+-    self.reference = None
+-    self.extra = 0.0
+-    self.report.update(samples=0, reduced=0, peak_extra=0.0, min_support=None)
+-
+-  def __getattr__(self, name):
+-    return getattr(self.guard, name)
+-
+-  @property
+-  def risk(self):
+-    return max(self.guard.risk, self.extra)
+-
+-  def observe(self, mover, arm, hand):
+-    self.guard.observe(mover, arm, hand)
+-    t, i, m = finger_loads(mover.b.read()[2])
+-    support = float(min(t, max(i, m)))
+-    if not np.isfinite([t, i, m]).all():
+-      self.guard.lost = True
+-      self.extra = 1.0
+-      return
+-    if self.reference is None:
+-      self.reference = max(0.08, support)
+-    # 100 Hz observations. A load loss of 20-55% raises the risk to 0-1.
+-    self.reference += (0.035 if support > self.reference else 0.012) * (support - self.reference)
+-    drop = (1.0 - support / max(0.08, self.reference) - 0.2) / 0.35
+-    self.extra = float(max(self.extra - 0.025, min(1.0, max(0.0, drop))))
+-    r = self.report
+-    r["samples"] += 1
+-    r["reduced"] += int(self.extra > self.guard.risk)
+-    r["peak_extra"] = max(r["peak_extra"], self.extra)
+-    r["min_support"] = support if r["min_support"] is None else min(support, r["min_support"])

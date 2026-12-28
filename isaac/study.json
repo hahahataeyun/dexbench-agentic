@@ -1,0 +1,4662 @@
+{
+  "pilot1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.2579563301987946
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.510030488949269
+          }
+        ],
+        "success": false,
+        "reason": "pick_failed",
+        "sim_s": 11.72,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0_BASE",
+            "delay_s": 2.3116378020495176
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.4755432929378003
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.6973410970531404
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 19.72,
+        "scan_to_verdict_s": 22.4455
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.7361457580700517
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3348320520017296
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3989163560327142
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 18.13,
+        "scan_to_verdict_s": 20.3918
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.4617888680659235
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.5172600857913494
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2330144301522523
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.86,
+        "scan_to_verdict_s": 14.6016
+      }
+    ],
+    "version": "pilot1"
+  },
+  "pilot6": {
+    "task": "r2",
+    "seed": 6,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.0014085529837757
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2074114801362157
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2651192718185484
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.19,
+        "scan_to_verdict_s": 15.9577
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15_LEVEL",
+            "delay_s": 2.2587773338891566
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.1452160619664937
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9631621101871133
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.21,
+        "scan_to_verdict_s": 17.1456
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.1832032720558345
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.069491006899625
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3367586920503527
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.38,
+        "scan_to_verdict_s": 16.3448
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.224372688913718
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.8925534470472485
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.991422208957374
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.9,
+        "scan_to_verdict_s": 13.1914
+      }
+    ],
+    "version": "pilot1"
+  },
+  "ab1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.1577495120000094
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3331792689859867
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2625412379857153
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.63,
+        "scan_to_verdict_s": 14.3233
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.8020058549009264
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2644587319809943
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 5.88,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.308733018813655
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2467789109796286
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 5.9,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.848225116962567
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.001540270866826
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.534858586965129
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.45,
+        "scan_to_verdict_s": 13.9917
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.964970608940348
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.349101193016395
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.129230892052874
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.51,
+        "scan_to_verdict_s": 14.1519
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.9953541420400143
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.20274959388189
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 5.82,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "ab1"
+  },
+  "ab3": {
+    "task": "r2",
+    "seed": 3,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.0887353639118373
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.876616857945919
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.255627478007227
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.16,
+        "scan_to_verdict_s": 14.2847
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.5502747630234808
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4863503170199692
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2769545579794794
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.04,
+        "scan_to_verdict_s": 14.9341
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.157800348009914
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.757994432002306
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.4811579999513924
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.02,
+        "scan_to_verdict_s": 13.7992
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 3.5532538478728384
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.23767020390369
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3358757640235126
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.64,
+        "scan_to_verdict_s": 15.4583
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 1.9356427839957178
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.16715923207812
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1201852129306644
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.89,
+        "scan_to_verdict_s": 14.4613
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 1.8872383460402489
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.69901592284441
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2082375450991094
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.89,
+        "scan_to_verdict_s": 13.9516
+      }
+    ],
+    "version": "ab1"
+  },
+  "ab5": {
+    "task": "r2",
+    "seed": 5,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 3.2860224249307066
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0120601661037654
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0484239729121327
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.93,
+        "scan_to_verdict_s": 15.8158
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 1.8072961270809174
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.9191647318657488
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.552870988845825
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.07,
+        "scan_to_verdict_s": 12.6482
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 1.9229964590631425
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9807197588961571
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.346810976974666
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.33,
+        "scan_to_verdict_s": 13.4117
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 1.7238027821294963
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.2769315829500556
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.6465410909149796
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.55,
+        "scan_to_verdict_s": 13.8239
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 1.8727988158352673
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.883121157065034
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2174609389621764
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.54,
+        "scan_to_verdict_s": 13.701
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 1.6936611058190465
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1947802831418812
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2102273378986865
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.07,
+        "scan_to_verdict_s": 12.7446
+      }
+    ],
+    "version": "ab1"
+  },
+  "ab2": {
+    "task": "r2",
+    "seed": 2,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.3606173351872712
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.531758083961904
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.268790562869981
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.05,
+        "scan_to_verdict_s": 14.168
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 3.360457151895389
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.540215958142653
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.029697444057092
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.9,
+        "scan_to_verdict_s": 15.5017
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.253261256031692
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.3190933750011027
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.147358627989888
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.41,
+        "scan_to_verdict_s": 14.0643
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.0645825639367104
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9868999819736928
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.6813217629678547
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.63,
+        "scan_to_verdict_s": 13.9434
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.0383923519402742
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.139023184077814
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 3.354575897101313
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.61,
+        "scan_to_verdict_s": 13.4987
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.1147152120247483
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 4.19576336001046
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.887987312162295
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.16,
+        "scan_to_verdict_s": 15.9539
+      }
+    ],
+    "version": "ab1"
+  },
+  "ab4": {
+    "task": "r2",
+    "seed": 4,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.5592287071049213
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4344369769096375
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.034974289126694
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.11,
+        "scan_to_verdict_s": 13.8262
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.1587676480412483
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1647441091481596
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.069216389907524
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.86,
+        "scan_to_verdict_s": 13.7783
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.989538152003661
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4674745879601687
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1610711810644716
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.52,
+        "scan_to_verdict_s": 14.5643
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.3404219751246274
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.223146420903504
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.6499737279955298
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.92,
+        "scan_to_verdict_s": 13.8607
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 3.581681983778253
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.116752258967608
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2968796819914132
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.04,
+        "scan_to_verdict_s": 15.6862
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.400976133067161
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.5039429678581655
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0833738441579044
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.9,
+        "scan_to_verdict_s": 13.7404
+      }
+    ],
+    "version": "ab1"
+  },
+  "ab6": {
+    "task": "r2",
+    "seed": 6,
+    "settings": {},
+    "trials": [
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 1.987958313897252
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.487346555106342
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.570321233011782
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.78,
+        "scan_to_verdict_s": 12.6853
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.049068702850491
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 4.616057554027066
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 4.1635517231188715
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.1,
+        "scan_to_verdict_s": 14.208
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 1.952131801052019
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.384335831971839
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.469106985023245
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.33,
+        "scan_to_verdict_s": 13.2781
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.4386719709727913
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0714689888991416
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1271723681129515
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.76,
+        "scan_to_verdict_s": 13.6308
+      },
+      {
+        "preference": {
+          "torso": "quiet",
+          "side_lean_deg": 10,
+          "sightline_cm": 6
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.114772805944085
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1694086680654436
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.013249818002805
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.63,
+        "scan_to_verdict_s": 13.5217
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.2052457199897617
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3943511510733515
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0039339708164334
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.06,
+        "scan_to_verdict_s": 12.9379
+      }
+    ],
+    "version": "ab1"
+  },
+  "r2_1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.9142624109517783
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3950570879969746
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0502529069781303
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.12,
+        "scan_to_verdict_s": 14.7649
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.2451165409293026
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.055185599019751
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.782501321984455
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.02,
+        "scan_to_verdict_s": 18.363
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0_BASE",
+            "delay_s": 2.3372260241303593
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 1.8785773690324277
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.042694967938587
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 17.96,
+        "scan_to_verdict_s": 20.3638
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.246332623064518
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9294123800937086
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.8557962540071458
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.41,
+        "scan_to_verdict_s": 14.1352
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.6958195879124105
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1771663911640644
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9457764509133995
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.48,
+        "scan_to_verdict_s": 19.81
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0_BASE",
+            "delay_s": 2.800487064057961
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.9986882728990167
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.02720303600654
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 19.36,
+        "scan_to_verdict_s": 21.6398
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 4.217877760995179
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.7503220529761165
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.015944942133501
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 17.77,
+        "scan_to_verdict_s": 19.9768
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.4130215370096266
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.06358908303082
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3964469030033797
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.26,
+        "scan_to_verdict_s": 18.577
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0_BASE",
+            "delay_s": 2.6940576729830354
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.0204430259764194
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.8952491460368037
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 18.43,
+        "scan_to_verdict_s": 20.9428
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r2_6": {
+    "task": "r2",
+    "seed": 6,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15_LEVEL",
+            "delay_s": 2.593753956956789
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 1.8455616841092706
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.8670917451381683
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.08,
+        "scan_to_verdict_s": 17.23
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.6254058049526066
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0336922500282526
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1357001890428364
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.72,
+        "scan_to_verdict_s": 16.6723
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.5065115441102535
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.733205049065873
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 4.908907127100974
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.83,
+        "scan_to_verdict_s": 17.872
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.7513523988891393
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.668295575072989
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.10909161507152
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.49,
+        "scan_to_verdict_s": 13.7294
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.596364113036543
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.813891713041812
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9874950391240418
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.68,
+        "scan_to_verdict_s": 13.7226
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.650001927977428
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.931334476917982
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1173263581003994
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.73,
+        "scan_to_verdict_s": 16.6538
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15_LEVEL",
+            "delay_s": 2.7454250110313296
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.7414929850492626
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2122165041510016
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.92,
+        "scan_to_verdict_s": 18.0263
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15_LEVEL",
+            "delay_s": 2.423328089993447
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 3.917392063885927
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.156654827995226
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 17.01,
+        "scan_to_verdict_s": 18.8112
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P15",
+            "delay_s": 2.129842311842367
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2415858290623873
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.8209402381908149
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.29,
+        "scan_to_verdict_s": 16.2717
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r2_3": {
+    "task": "r2",
+    "seed": 3,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.6936487189959735
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1744898760225624
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9825870061758906
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.09,
+        "scan_to_verdict_s": 16.2045
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.0716449681203812
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0922314720228314
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9434200178366154
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.08,
+        "scan_to_verdict_s": 17.7194
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6_LEVEL",
+            "delay_s": 2.0526256270240992
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.5578435400966555
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1716308400500566
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.68,
+        "scan_to_verdict_s": 19.1193
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.165896193124354
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0244997630361468
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0307243801653385
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.54,
+        "scan_to_verdict_s": 14.6297
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 1.9822446808684617
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0807112380862236
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.088197940029204
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.25,
+        "scan_to_verdict_s": 18.2927
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6_LEVEL",
+            "delay_s": 2.4676839208696038
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.0121509809978306
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1992438258603215
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.98,
+        "scan_to_verdict_s": 19.733
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.080784731078893
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4000333240255713
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3778657109942287
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.91,
+        "scan_to_verdict_s": 18.4507
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.311648636125028
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.16771405399777
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1058345339260995
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.12,
+        "scan_to_verdict_s": 17.5782
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6_LEVEL",
+            "delay_s": 2.4059815448708832
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.19886484881863
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0705088251270354
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.81,
+        "scan_to_verdict_s": 19.2544
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r2_5": {
+    "task": "r2",
+    "seed": 5,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 2.428141802083701
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0532610181253403
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.5568228929769248
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.03,
+        "scan_to_verdict_s": 14.2613
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 2.830512055195868
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9447182570584118
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.878608822822571
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.59,
+        "scan_to_verdict_s": 17.474
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12_LEVEL",
+            "delay_s": 2.6968799780588597
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.168938125949353
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1195976461749524
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.43,
+        "scan_to_verdict_s": 18.7803
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 3.9424924650229514
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1495756439398974
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.459632605081424
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.85,
+        "scan_to_verdict_s": 15.9937
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 2.0435454619582742
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4228335910011083
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.067539504962042
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.67,
+        "scan_to_verdict_s": 17.3509
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12_LEVEL",
+            "delay_s": 2.782198339002207
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.2097874770406634
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.192730013979599
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.51,
+        "scan_to_verdict_s": 19.0464
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 2.355504784034565
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.938490934902802
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0855889869853854
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.03,
+        "scan_to_verdict_s": 17.059
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12",
+            "delay_s": 2.094238883117214
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.6230281239841133
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.171835880028084
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.76,
+        "scan_to_verdict_s": 17.1201
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P12_LEVEL",
+            "delay_s": 2.3340254849754274
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.2444438280072063
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9399179990869015
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.38,
+        "scan_to_verdict_s": 19.0366
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r2_2": {
+    "task": "r2",
+    "seed": 2,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3_LEVEL",
+            "delay_s": 2.6995713638607413
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.245138884987682
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.4698057810310274
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.24,
+        "scan_to_verdict_s": 19.872
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.0900864091236144
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.210429493105039
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.18110240297392
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.16,
+        "scan_to_verdict_s": 17.8849
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.557337424950674
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.432477266062051
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0582082790788263
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.63,
+        "scan_to_verdict_s": 18.1777
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.5100175039842725
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3177951651159674
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.109623661963269
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.9,
+        "scan_to_verdict_s": 14.8255
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 3.9165091649629176
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.215261687990278
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.4308947469107807
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.43,
+        "scan_to_verdict_s": 16.2712
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 3.425926964962855
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0977580861654133
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.200932481791824
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.71,
+        "scan_to_verdict_s": 19.0905
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3_LEVEL",
+            "delay_s": 2.425508515909314
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.597342910943553
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2352946479804814
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.07,
+        "scan_to_verdict_s": 20.2794
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3_SOFT",
+            "delay_s": 2.8540624149609357
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.4846849909517914
+          }
+        ],
+        "success": false,
+        "reason": "clear",
+        "sim_s": 10.89,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P3",
+            "delay_s": 2.7348604290746152
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.6680390040855855
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.4194684610702097
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.12,
+        "scan_to_verdict_s": 19.0565
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r2_4": {
+    "task": "r2",
+    "seed": 4,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9_LEVEL",
+            "delay_s": 2.150322292931378
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.083463276969269
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.363955444889143
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.43,
+        "scan_to_verdict_s": 19.8667
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.063855414977297
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2942129131406546
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.279295555083081
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.11,
+        "scan_to_verdict_s": 17.6213
+      },
+      {
+        "preference": {
+          "planner": "approach"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.4782249280251563
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.3347287960350513
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3866613020654768
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.62,
+        "scan_to_verdict_s": 18.0587
+      },
+      {
+        "preference": {
+          "planner": "carry"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.3402767239604145
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2670279119629413
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.790621396852657
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.03,
+        "scan_to_verdict_s": 14.3774
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.393641907023266
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4722459469921887
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2432563800830394
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 11.8,
+        "scan_to_verdict_s": 13.8782
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 1.9839414830785245
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.7056416738778353
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.5187145830132067
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.01,
+        "scan_to_verdict_s": 17.4384
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9_LEVEL",
+            "delay_s": 3.070128671824932
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.8821220928803086
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.925583585863933
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.31,
+        "scan_to_verdict_s": 19.7577
+      },
+      {
+        "preference": {
+          "planner": "agent"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9_LEVEL",
+            "delay_s": 3.080130466958508
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 3.095282780006528
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.4713797389995307
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.74,
+        "scan_to_verdict_s": 20.2254
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P9",
+            "delay_s": 2.6976722178515047
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.1218202251475304
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0030026440508664
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.96,
+        "scan_to_verdict_s": 18.3291
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r1_60017": {
+    "task": "r1",
+    "seed": 60017,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.472599080996588
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.2219741030130535
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 10.68,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.399848853936419
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.3089544440153986
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 13.0,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.00601988309063
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.387297532055527
+          }
+        ],
+        "success": false,
+        "reason": "extract",
+        "sim_s": 12.89,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P2",
+            "delay_s": 2.1247643509414047
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.1326715229079127
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 11.99,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r1_60020": {
+    "task": "r1",
+    "seed": 60020,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.4857348271179944
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.265636681811884
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 11.0,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 4.033237228170037
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.7560169869102538
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 10.74,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P1",
+            "delay_s": 3.139750251080841
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.8620808459818363
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 9.75,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 3.2440421590581536
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 3.3493555430322886
+          }
+        ],
+        "success": false,
+        "reason": "fruit_lost",
+        "sim_s": 17.81,
+        "scan_to_verdict_s": 44.9423
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r1_60018": {
+    "task": "r1",
+    "seed": 60018,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [],
+        "success": false,
+        "reason": "no_feasible_motion",
+        "sim_s": 6.28,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.813675293000415
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.361520384903997
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 13.92,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 5.2085597747936845
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 3.9726038889493793
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 16.35,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [],
+        "success": false,
+        "reason": "no_feasible_motion",
+        "sim_s": 5.95,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r1_60019": {
+    "task": "r1",
+    "seed": 60019,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P1",
+            "delay_s": 2.8701146291568875
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.386809404939413
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 9.21,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.5858024479821324
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 1.830762811936438
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 14.61,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P2",
+            "delay_s": 2.3267450949642807
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.7820949610322714
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 14.89,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.4705940338317305
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.329138590954244
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 11.56,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r3_baseline": {
+    "task": "r3",
+    "seed": 20261230,
+    "settings": {
+      "TPG_EGO_QP": "baseline",
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.4040906911250204
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.8830274401698261
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.512599078938365
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.9,
+        "scan_to_verdict_s": 15.0824
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.4426131630316377
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2868167739361525
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.505016707116738
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.8,
+        "scan_to_verdict_s": 14.5624
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.2245863610878587
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9382702729199082
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1366778451483697
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.1,
+        "scan_to_verdict_s": 13.4479
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.592178974999115
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4374886988662183
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.166582267032936
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.43,
+        "scan_to_verdict_s": 13.6972
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.712226319126785
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.638106885133311
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.308328653918579
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.87,
+        "scan_to_verdict_s": 14.7409
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G13_0",
+            "delay_s": 2.4080614580307156
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9401921210810542
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.934791584033519
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.71,
+        "scan_to_verdict_s": 14.2022
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.7691847630776465
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9451692909933627
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0134803338441998
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.26,
+        "scan_to_verdict_s": 13.6808
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.3565614600665867
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.195370029192418
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 1.9572820561006665
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.72,
+        "scan_to_verdict_s": 14.4593
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.918540437007323
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.937167074996978
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2388684100005776
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.7,
+        "scan_to_verdict_s": 14.3892
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.0442549609579146
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.8958819520194083
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1497336679603904
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.83,
+        "scan_to_verdict_s": 14.8302
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G13_0",
+            "delay_s": 2.5350650688633323
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.691358017968014
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.5353952010627836
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.3,
+        "scan_to_verdict_s": 13.8238
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.585552782053128
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9989816318266094
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.269415571121499
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.29,
+        "scan_to_verdict_s": 13.7918
+      }
+    ],
+    "version": "r2_1"
+  },
+  "r3_guarded": {
+    "task": "r3",
+    "seed": 20261230,
+    "settings": {
+      "TPG_EGO_QP": "guarded",
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.6238031929824501
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.985605460125953
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.52244752086699
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.9,
+        "scan_to_verdict_s": 15.0994
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.131995749892667
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.8782594178337604
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.5620038660708815
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.58,
+        "scan_to_verdict_s": 14.3138
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.9122045109979808
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.33084895205684
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.8458856570068747
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.11,
+        "scan_to_verdict_s": 14.1606
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.6526204058900476
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2082623208407313
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 3.420645595062524
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.17,
+        "scan_to_verdict_s": 14.3288
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.8129612060729414
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.5100356419570744
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3632672110106796
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.46,
+        "scan_to_verdict_s": 14.5454
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G13_0",
+            "delay_s": 1.8353037179913372
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.654706573812291
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3807952830102295
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.8,
+        "scan_to_verdict_s": 14.3473
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.8863297901116312
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.350314863026142
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1285825630184263
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.02,
+        "scan_to_verdict_s": 13.4433
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.183060298906639
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.6831789321731776
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.405898900004104
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.66,
+        "scan_to_verdict_s": 14.4888
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.8015634689945728
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.456867312081158
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2827269819099456
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.72,
+        "scan_to_verdict_s": 14.5965
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 1.9911596679594368
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.385144968982786
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.7277345499023795
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.84,
+        "scan_to_verdict_s": 14.9515
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G13_0",
+            "delay_s": 1.7183547210879624
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 5.000765450997278
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.631226072087884
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.11,
+        "scan_to_verdict_s": 15.0752
+      },
+      {
+        "preference": null,
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "G11_0",
+            "delay_s": 2.359393874183297
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.836900723166764
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.6108024111017585
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.06,
+        "scan_to_verdict_s": 13.5411
+      }
+    ],
+    "version": "r2_1"
+  },
+  "edge1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 22
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.6379341010469943
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.0429862949531525
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0736634170170873
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.28,
+        "scan_to_verdict_s": 14.4759
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 18
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.428781910100952
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2553104560356587
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.061135306954384
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 12.85,
+        "scan_to_verdict_s": 14.3271
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 28
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.470377540914342
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.8133110660128295
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1889925349969417
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.54,
+        "scan_to_verdict_s": 15.6337
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 28
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.740445988951251
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2485233379993588
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.0698100328445435
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.72,
+        "scan_to_verdict_s": 14.6874
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 18
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.3854125780053437
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 1.9423113469965756
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3766061500646174
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 13.43,
+        "scan_to_verdict_s": 14.9186
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 22
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 1.7378184099216014
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.483468077145517
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.111988347955048
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.21,
+        "scan_to_verdict_s": 15.6052
+      }
+    ],
+    "version": "edge1"
+  },
+  "rail1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1",
+      "TPG_QP_RAIL": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 22
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 3.0511685230303556
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.5361537721473724
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 6.59,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 18
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.7484222629573196
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.2256531259045005
+          }
+        ],
+        "success": false,
+        "reason": "target_dropped",
+        "sim_s": 7.53,
+        "scan_to_verdict_s": 9.2286
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 28
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 3.24599222606048
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.376322861062363
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 6.54,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 28
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.108645946951583
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.063952294876799
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 6.13,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 18
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.1313695069402456
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.871261022053659
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 6.78,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "guarded",
+          "wrap_mm": 22
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.6331557650119066
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.4532688008621335
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 6.51,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "rail1"
+  },
+  "lift_60017": {
+    "task": "r1",
+    "seed": 60017,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1",
+      "TPG_RB_LIFT_QP": "1"
+    },
+    "trials": [
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P2",
+            "delay_s": 3.0035994320642203
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.2369030178524554
+          }
+        ],
+        "success": false,
+        "reason": "pick_failed",
+        "sim_s": 10.63,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.91542354086414
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.232072436949238
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 14.24,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 5.6497103800065815
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.6357701041270047
+          }
+        ],
+        "success": false,
+        "reason": "no_opposition",
+        "sim_s": 16.11,
+        "scan_to_verdict_s": null
+      },
+      {
+        "preference": {},
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P2",
+            "delay_s": 2.0951019020285457
+          },
+          {
+            "phase": "plan_close",
+            "frame": "above",
+            "action": "CLOSE",
+            "delay_s": 2.8735152089502662
+          }
+        ],
+        "success": false,
+        "reason": "pick_failed",
+        "sim_s": 10.83,
+        "scan_to_verdict_s": null
+      }
+    ],
+    "version": "lift_60017"
+  },
+  "prune1": {
+    "task": "r2",
+    "seed": 1,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.108785399934277
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.225235069869086
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.065410968847573
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.17,
+        "scan_to_verdict_s": 18.396
+      },
+      {
+        "preference": {
+          "planner": "adaptive",
+          "winner_only": true
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.1705659572035074
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 4.331227249931544
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.402224431047216
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 16.93,
+        "scan_to_verdict_s": 18.5563
+      },
+      {
+        "preference": {
+          "planner": "adaptive",
+          "winner_only": true
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.513485203962773
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.639408835908398
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.3917290868703276
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.16,
+        "scan_to_verdict_s": 16.6145
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P0",
+            "delay_s": 2.066845341818407
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.246114315930754
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1829074500128627
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 15.91,
+        "scan_to_verdict_s": 18.281
+      }
+    ],
+    "version": "release"
+  },
+  "prune3": {
+    "task": "r2",
+    "seed": 3,
+    "settings": {
+      "TPG_QP_CONTACT_AUDIT": "1"
+    },
+    "trials": [
+      {
+        "preference": {
+          "planner": "adaptive",
+          "winner_only": true
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.4848468941636384
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.7631573060061783
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.1160030639730394
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.08,
+        "scan_to_verdict_s": 17.1908
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.6791127789765596
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.3650400198530406
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2065734469797462
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.57,
+        "scan_to_verdict_s": 17.8444
+      },
+      {
+        "preference": {
+          "planner": "adaptive"
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.1513400520198047
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 2.043750280048698
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.153113696957007
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.2,
+        "scan_to_verdict_s": 17.8619
+      },
+      {
+        "preference": {
+          "planner": "adaptive",
+          "winner_only": true
+        },
+        "decisions": [
+          {
+            "phase": "choose",
+            "frame": "scan00",
+            "action": "P6",
+            "delay_s": 2.3076088409870863
+          },
+          {
+            "phase": "plan_close",
+            "frame": "forecast",
+            "action": "CLOSE",
+            "delay_s": 3.7141295950859785
+          },
+          {
+            "phase": "plan_open",
+            "frame": "arrived",
+            "action": "OPEN",
+            "delay_s": 2.2305713589303195
+          }
+        ],
+        "success": true,
+        "reason": "success",
+        "sim_s": 14.2,
+        "scan_to_verdict_s": 17.1777
+      }
+    ],
+    "version": "release"
+  }
+}

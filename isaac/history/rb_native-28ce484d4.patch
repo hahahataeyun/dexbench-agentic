@@ -1,0 +1,18 @@
+--- a/dexbench/rb_native.py
++++ b/dexbench/rb_native.py
+@@ -612,7 +612,6 @@
+ 
+ 
+ class Bridge:
+-  contact_log = None
+   carry = None
+   arm_ramp = None
+   profile = None
+@@ -666,6 +665,7 @@
+     if max_dim > address_width or max_dim not in (1, 3, 4, 6):
+       raise ValueError(f"Unsupported native contact layout: {max_dim=} {address_width=}")
+     self.native = NativeStep(s.mj_model, dt=m._solver_dt, warp_model=s.mjw_model)
++    self.contact_log = None
+     self.wp, self.m, self.log, self.out = wp, m, log, Path(out)
+     self.device = s.device
+     self.shadow = os.getenv("TPG_RB_NATIVE_SHADOW") == "1"

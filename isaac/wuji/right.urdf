@@ -1,0 +1,129 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="wuji1_right"><link name="right_palm_link">
+    <inertial><origin xyz="0.00152445 0.00264235 0.0376699" rpy="0.188412 0.0818222 -3.09821" /><mass value="0.16914" /><inertia ixx="0.000140677" iyy="9.58896e-05" izz="5.81329e-05" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.0017576 0.00316855 0.0380792" rpy="-0.0725946 -0.111455 -0.0802601" /><geometry><mesh filename="meshes/mesh_014.obj" /></geometry><material name="m14"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0.00182932 0.0031079 0.037505" rpy="-0.0698989 -0.105823 -0.0808157" /><geometry><mesh filename="meshes/mesh_015.obj" /></geometry></collision>
+  </link>
+  <link name="right_finger1_link1">
+    <inertial><origin xyz="-0.0099171 -0.0059845 0.00152324" rpy="0.378803 0.240814 -0.721622" /><mass value="0.0075" /><inertia ixx="3.37599e-07" iyy="3.01198e-07" izz="2.11203e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00216277 -0.00205756 0.00764928" rpy="0.394942 0.0853113 -0.571145" /><geometry><mesh filename="meshes/mesh_016.obj" /></geometry><material name="m16"><color rgba="0.7 0.7 0.7 1" /></material></visual>
+  </link>
+  <joint name="right_finger1_joint1" type="revolute"><parent link="right_palm_link" /><child link="right_finger1_link1" /><origin xyz="0.0085244 0.020575 0.028712" rpy="-1.33545 -0.376237 -0.710306" /><axis xyz="0 1 0" /><limit lower="0.0670405" upper="1.62284" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger1_link2">
+    <inertial><origin xyz="-0.00136057 -8.49029e-05 0.0150056" rpy="0.0422489 0.0766239 0.791934" /><mass value="0.0333532" /><inertia ixx="4.2114e-06" iyy="4.06368e-06" izz="2.19943e-06" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00104771 2.5215e-05 0.016617" rpy="-0.00231151 0.0218806 1.20234" /><geometry><mesh filename="meshes/mesh_017.obj" /></geometry><material name="m18"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0170004" rpy="0 -0 0" /><geometry><cylinder radius="0.00661572" length="0.0402698" /></geometry></collision>
+    <visual><origin xyz="0.000227904 0.000284257 0.0141181" rpy="-0.610594 -0.847321 -2.63634" /><geometry><mesh filename="meshes/mesh_022.obj" /></geometry><material name="m20"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0.000231951 0.000271664 0.0141986" rpy="-0.612179 -0.857465 -2.63503" /><geometry><mesh filename="meshes/mesh_023.obj" /></geometry></collision>
+  </link>
+  <joint name="right_finger1_joint2" type="revolute"><parent link="right_finger1_link1" /><child link="right_finger1_link2" /><origin xyz="-0.0047549 -0.0060191 0.014132" rpy="0.568846 0.198576 -1.36336" /><axis xyz="0 1 0" /><limit lower="-0.0932908" upper="0.977809" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger1_link3">
+    <inertial><origin xyz="0.000775215 -0.000210057 0.0127726" rpy="0 0.0197916 0" /><mass value="0.0165" /><inertia ixx="1.4604e-06" iyy="1.42e-06" izz="4.49604e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.00131952 -0.000232251 0.0127453" rpy="-0.00228893 0.0516303 0" /><geometry><mesh filename="meshes/mesh_018.obj" /></geometry><material name="m22"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0140091" rpy="0 -0 0" /><geometry><cylinder radius="0.0110676" length="0.0384806" /></geometry></collision>
+  </link>
+  <joint name="right_finger1_joint3" type="revolute"><parent link="right_finger1_link2" /><child link="right_finger1_link3" /><origin xyz="-0.00037714 0.001058 0.034673" rpy="0.0490456 0.0127525 1.23288" /><axis xyz="0 1 0" /><limit lower="-0.459636" upper="1.56686" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger1_link4">
+    <inertial><origin xyz="3.12489e-05 -0.0001544 0.0148945" rpy="-0.14541 -0 1.5708" /><mass value="0.0206" /><inertia ixx="1.78779e-06" iyy="1.75044e-06" izz="7.77343e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.000307726 -0.000198902 0.0129332" rpy="-0.00747853 -0.0275964 0" /><geometry><mesh filename="meshes/mesh_019.obj" /></geometry><material name="m24"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0.000373821 -0.000169537 0.0131417" rpy="-0.0108716 -0.0238365 -2.71128e-20" /><geometry><mesh filename="meshes/mesh_020.obj" /></geometry></collision>
+    <visual><origin xyz="0.000307723 -0.000198902 0.0129332" rpy="-0.00747854 -0.0275964 1.35577e-20" /><geometry><mesh filename="meshes/mesh_021.obj" /></geometry><material name="m26"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+  </link>
+  <joint name="right_finger1_joint4" type="revolute"><parent link="right_finger1_link3" /><child link="right_finger1_link4" /><origin xyz="0 0 0.0295" rpy="0 -0.00117413 0" /><axis xyz="0 1 0" /><limit lower="-0.468726" upper="1.55797" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger2_link1">
+    <inertial><origin xyz="-0.00132914 -2.06891e-08 0.000319815" rpy="0 0.785397 0" /><mass value="0.0032" /><inertia ixx="1.1e-07" iyy="7e-08" izz="5e-08" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00194119 -8.75155e-08 -3.25828e-05" rpy="0 0.731893 0" /><geometry><mesh filename="meshes/mesh_024.obj" /></geometry><material name="m27"><color rgba="0.7 0.7 0.7 1" /></material></visual>
+  </link>
+  <joint name="right_finger2_joint1" type="revolute"><parent link="right_palm_link" /><child link="right_finger2_link1" /><origin xyz="-0.0058701 0.029434 0.091917" rpy="-0.110749 -0.0758557 -0.217694" /><axis xyz="0 1 0" /><limit lower="-0.153754" upper="1.56515" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger2_link2">
+    <inertial><origin xyz="1.85614e-06 0.00370979 0.0184837" rpy="0.029486 -0 1.5708" /><mass value="0.033" /><inertia ixx="6.34e-06" iyy="6.31472e-06" izz="8.85281e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="3.46709e-06 0.00341394 0.0179315" rpy="0.0236839 0.000528406 1.2517e-05" /><geometry><mesh filename="meshes/mesh_025.obj" /></geometry><material name="m29"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0 0.003 0.021631" rpy="0 -0 0" /><geometry><cylinder radius="0.010221" length="0.0544356" /></geometry></collision>
+  </link>
+  <joint name="right_finger2_joint2" type="revolute"><parent link="right_finger2_link1" /><child link="right_finger2_link2" /><origin xyz="0.0022 0 0.00400001" rpy="-8.67395e-19 0.00881247 1.5708" /><axis xyz="0 1 0" /><limit lower="-0.378812" upper="0.361188" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger2_link3">
+    <inertial><origin xyz="0.000342045 1.41767e-05 0.0134814" rpy="0 -0.0293779 0" /><mass value="0.0165" /><inertia ixx="1.47088e-06" iyy="1.44e-06" izz="4.49118e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.000466366 4.86442e-05 0.012819" rpy="0.147364 -0.0093451 1.56941" /><geometry><mesh filename="meshes/mesh_026.obj" /></geometry><material name="m31"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0136213" rpy="0 -0 0" /><geometry><cylinder radius="0.010221" length="0.0422198" /></geometry></collision>
+  </link>
+  <joint name="right_finger2_joint3" type="revolute"><parent link="right_finger2_link2" /><child link="right_finger2_link3" /><origin xyz="0 0.00475028 0.0436177" rpy="8.67453e-19 -0.0144863 -1.57106" /><axis xyz="0 1 0" /><limit lower="-0.463214" upper="1.56299" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger2_link4">
+    <inertial><origin xyz="-0.000676323 -0.000125288 0.0107855" rpy="-0.0144429 -0.185838 -0.00399433" /><mass value="0.01718" /><inertia ixx="1.17777e-06" iyy="1.07161e-06" izz="4.06444e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00150518 0.000143632 0.00908132" rpy="-0.116331 -0.0079617 1.57173" /><geometry><mesh filename="meshes/mesh_027.obj" /></geometry><material name="m33"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="-0.00145816 0.000144362 0.00944742" rpy="-0.136357 -0.0065979 1.5717" /><geometry><mesh filename="meshes/mesh_028.obj" /></geometry></collision>
+    <visual><origin xyz="-0.00150509 0.000143552 0.00908131" rpy="-0.116338 -0.00796169 1.57173" /><geometry><mesh filename="meshes/mesh_029.obj" /></geometry><material name="m35"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+  </link>
+  <joint name="right_finger2_joint4" type="revolute"><parent link="right_finger2_link3" /><child link="right_finger2_link4" /><origin xyz="0 0 0.0295" rpy="0 -0.00676343 0" /><axis xyz="0 1 0" /><limit lower="-0.461537" upper="1.58206" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger3_link1">
+    <inertial><origin xyz="-0.00132908 3.41333e-09 0.000319983" rpy="0 0.785397 0" /><mass value="0.0032" /><inertia ixx="1.1e-07" iyy="7e-08" izz="5e-08" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00194097 -1.53456e-07 -3.25474e-05" rpy="0 0.731875 0" /><geometry><mesh filename="meshes/mesh_030.obj" /></geometry><material name="m36"><color rgba="0.7 0.7 0.7 1" /></material></visual>
+  </link>
+  <joint name="right_finger3_joint1" type="revolute"><parent link="right_palm_link" /><child link="right_finger3_link1" /><origin xyz="-0.01046 0.0074615 0.089544" rpy="-5.09939e-05 -0.108794 0.000584972" /><axis xyz="0 1 0" /><limit lower="-0.142872" upper="1.57313" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger3_link2">
+    <inertial><origin xyz="1.86459e-06 0.0037098 0.0184837" rpy="0.029486 -0 1.5708" /><mass value="0.033" /><inertia ixx="6.34e-06" iyy="6.31472e-06" izz="8.85281e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="3.6963e-06 0.00341487 0.0179303" rpy="0.0237623 0.000553205 1.31479e-05" /><geometry><mesh filename="meshes/mesh_031.obj" /></geometry><material name="m38"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0 0.003 0.021631" rpy="0 -0 0" /><geometry><cylinder radius="0.010184" length="0.0544356" /></geometry></collision>
+  </link>
+  <joint name="right_finger3_joint2" type="revolute"><parent link="right_finger3_link1" /><child link="right_finger3_link2" /><origin xyz="0.0022 0 0.00400001" rpy="-1.73522e-18 -0.0238531 1.5708" /><axis xyz="0 1 0" /><limit lower="-0.346147" upper="0.393853" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger3_link3">
+    <inertial><origin xyz="0.00033388 1.06802e-05 0.0134865" rpy="0 -0.0293779 0" /><mass value="0.0165" /><inertia ixx="1.47088e-06" iyy="1.44e-06" izz="4.49118e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.000472225 5.31282e-05 0.0128129" rpy="0.146873 -0.0100642 1.56931" /><geometry><mesh filename="meshes/mesh_032.obj" /></geometry><material name="m40"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0136212" rpy="0 -0 0" /><geometry><cylinder radius="0.010184" length="0.0422198" /></geometry></collision>
+  </link>
+  <joint name="right_finger3_joint3" type="revolute"><parent link="right_finger3_link2" /><child link="right_finger3_link3" /><origin xyz="0 0.00475 0.0436177" rpy="-4.44093e-16 0.00428387 -1.57106" /><axis xyz="0 1 0" /><limit lower="-0.478184" upper="1.54692" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger3_link4">
+    <inertial><origin xyz="-0.000676528 -0.00012547 0.0107852" rpy="-0.0144541 -0.185837 -0.00394222" /><mass value="0.01718" /><inertia ixx="1.17777e-06" iyy="1.07161e-06" izz="4.06449e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00150526 0.000144106 0.00908017" rpy="-0.116226 -0.00798766 1.57173" /><geometry><mesh filename="meshes/mesh_033.obj" /></geometry><material name="m42"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="-0.0014332 0.000143239 0.00923298" rpy="-0.115261 -0.00464012 1.57133" /><geometry><mesh filename="meshes/mesh_034.obj" /></geometry></collision>
+    <visual><origin xyz="-0.00150526 0.000144026 0.00908017" rpy="-0.116223 -0.00802372 1.57142" /><geometry><mesh filename="meshes/mesh_035.obj" /></geometry><material name="m44"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+  </link>
+  <joint name="right_finger3_joint4" type="revolute"><parent link="right_finger3_link3" /><child link="right_finger3_link4" /><origin xyz="0 0 0.0295" rpy="0 0.00115599 0" /><axis xyz="0 1 0" /><limit lower="-0.469556" upper="1.57334" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger4_link1">
+    <inertial><origin xyz="-0.00132912 1.24361e-09 0.000319884" rpy="0 0.785397 0" /><mass value="0.0032" /><inertia ixx="1.1e-07" iyy="7e-08" izz="5e-08" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00194128 -1.50066e-07 -3.24859e-05" rpy="0 0.731854 0" /><geometry><mesh filename="meshes/mesh_036.obj" /></geometry><material name="m45"><color rgba="0.7 0.7 0.7 1" /></material></visual>
+  </link>
+  <joint name="right_finger4_joint1" type="revolute"><parent link="right_palm_link" /><child link="right_finger4_link1" /><origin xyz="-0.0076649 -0.013712 0.084429" rpy="0.0903204 -0.0758901 0.0478128" /><axis xyz="0 1 0" /><limit lower="-0.162977" upper="1.55092" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger4_link2">
+    <inertial><origin xyz="1.84945e-06 0.00370375 0.0185161" rpy="0.029486 -0 1.5708" /><mass value="0.033" /><inertia ixx="6.34e-06" iyy="6.31472e-06" izz="8.85281e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="3.5451e-06 0.00341202 0.0179746" rpy="0.0247009 0.000532583 1.3158e-05" /><geometry><mesh filename="meshes/mesh_037.obj" /></geometry><material name="m47"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0 0.003 0.021669" rpy="0 -0 0" /><geometry><cylinder radius="0.0101786" length="0.0543668" /></geometry></collision>
+  </link>
+  <joint name="right_finger4_joint2" type="revolute"><parent link="right_finger4_link1" /><child link="right_finger4_link2" /><origin xyz="0.0022 0 0.00400001" rpy="-0.000604893 -0.0100207 1.5708" /><axis xyz="0 1 0" /><limit lower="-0.359979" upper="0.380021" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger4_link3">
+    <inertial><origin xyz="0.000319082 1.04411e-05 0.0135409" rpy="0 -0.0293779 0" /><mass value="0.0165" /><inertia ixx="1.47088e-06" iyy="1.44e-06" izz="4.49118e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.000443169 5.50776e-05 0.0128379" rpy="0.149044 -0.0103641 1.56924" /><geometry><mesh filename="meshes/mesh_038.obj" /></geometry><material name="m49"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0136532" rpy="0 -0 0" /><geometry><cylinder radius="0.0101786" length="0.0421562" /></geometry></collision>
+  </link>
+  <joint name="right_finger4_joint3" type="revolute"><parent link="right_finger4_link2" /><child link="right_finger4_link3" /><origin xyz="0 0.00472362 0.0436206" rpy="-2.16841e-19 -0.00278208 -1.57106" /><axis xyz="0 1 0" /><limit lower="-0.473113" upper="1.55209" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger4_link4">
+    <inertial><origin xyz="-0.000714949 -0.000139909 0.0108406" rpy="-0.0149512 -0.185868 -0.00164745" /><mass value="0.01718" /><inertia ixx="1.17803e-06" iyy="1.07186e-06" izz="4.06933e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00154513 0.000149942 0.00911106" rpy="-0.114024 -0.00790209 1.5717" /><geometry><mesh filename="meshes/mesh_039.obj" /></geometry><material name="m51"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="-0.00141812 0.000113667 0.00938015" rpy="-0.140452 0.00322969 1.63402" /><geometry><mesh filename="meshes/mesh_040.obj" /></geometry></collision>
+    <visual><origin xyz="-0.00154513 0.000149879 0.00911105" rpy="-0.114024 -0.00790209 1.5717" /><geometry><mesh filename="meshes/mesh_041.obj" /></geometry><material name="m53"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+  </link>
+  <joint name="right_finger4_joint4" type="revolute"><parent link="right_finger4_link3" /><child link="right_finger4_link4" /><origin xyz="0 0 0.0295" rpy="0 -0.00473222 0" /><axis xyz="0 1 0" /><limit lower="-0.472968" upper="1.56813" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger5_link1">
+    <inertial><origin xyz="-0.00132913 1.08611e-08 0.000319899" rpy="0 0.785397 0" /><mass value="0.0032" /><inertia ixx="1.1e-07" iyy="7e-08" izz="5e-08" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00194146 -4.00747e-08 -3.22459e-05" rpy="0 0.731914 0" /><geometry><mesh filename="meshes/mesh_042.obj" /></geometry><material name="m54"><color rgba="0.7 0.7 0.7 1" /></material></visual>
+  </link>
+  <joint name="right_finger5_joint1" type="revolute"><parent link="right_palm_link" /><child link="right_finger5_link1" /><origin xyz="-0.00226865 -0.0340011 0.0742813" rpy="0.192013 -0.0610634 0.163813" /><axis xyz="0 1 0" /><limit lower="-0.194644" upper="1.52646" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger5_link2">
+    <inertial><origin xyz="1.84966e-06 0.0037023 0.0193362" rpy="0.029486 -0 1.5708" /><mass value="0.033" /><inertia ixx="6.34e-06" iyy="6.31472e-06" izz="8.85281e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="5.16232e-06 0.00340274 0.0191535" rpy="0.0409795 0.000676553 2.77403e-05" /><geometry><mesh filename="meshes/mesh_043.obj" /></geometry><material name="m56"><color rgba="0.9 0.8 0.6 1" /></material></visual>
+    <collision><origin xyz="0 0.003 0.0217777" rpy="0 -0 0" /><geometry><cylinder radius="0.0101586" length="0.0541512" /></geometry></collision>
+  </link>
+  <joint name="right_finger5_joint2" type="revolute"><parent link="right_finger5_link1" /><child link="right_finger5_link2" /><origin xyz="0.0022 0 0.00400001" rpy="-0.000756626 -0.0142878 1.57081" /><axis xyz="0 1 0" /><limit lower="-0.355712" upper="0.384288" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger5_link3">
+    <inertial><origin xyz="0.000328501 5.05492e-06 0.0142853" rpy="0 -0.0293779 0" /><mass value="0.0165" /><inertia ixx="1.47088e-06" iyy="1.44e-06" izz="4.49118e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="0.000503183 6.69209e-05 0.0140536" rpy="0.170312 -0.0213763 1.61456" /><geometry><mesh filename="meshes/mesh_044.obj" /></geometry><material name="m58"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="0 0 0.0146523" rpy="0 -0 0" /><geometry><cylinder radius="0.0101586" length="0.0401579" /></geometry></collision>
+  </link>
+  <joint name="right_finger5_joint3" type="revolute"><parent link="right_finger5_link2" /><child link="right_finger5_link3" /><origin xyz="0 0.004717 0.0436213" rpy="4.44117e-16 0.011176 -1.57106" /><axis xyz="0 1 0" /><limit lower="-0.487219" upper="1.53858" effort="2.0" velocity="3.14" /></joint>
+  <link name="right_finger5_link4">
+    <inertial><origin xyz="-0.000754828 -0.000172322 0.0122784" rpy="-0.0150969 -0.185876 -0.00097505" /><mass value="0.01718" /><inertia ixx="1.1781e-06" iyy="1.07193e-06" izz="4.07074e-07" ixy="0" ixz="0" iyz="0" /></inertial>
+    <visual><origin xyz="-0.00153999 0.000105174 0.0107171" rpy="-0.0984608 -0.0166859 1.40346" /><geometry><mesh filename="meshes/mesh_045.obj" /></geometry><material name="m60"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+    <collision><origin xyz="-0.00147024 0.000151003 0.0109764" rpy="-0.109434 -0.0132357 1.45091" /><geometry><mesh filename="meshes/mesh_046.obj" /></geometry></collision>
+    <visual><origin xyz="-0.00153999 0.000105116 0.0107171" rpy="-0.0984608 -0.0166859 1.40346" /><geometry><mesh filename="meshes/mesh_047.obj" /></geometry><material name="m62"><color rgba="0.6 0.8 0.9 1" /></material></visual>
+  </link>
+  <joint name="right_finger5_joint4" type="revolute"><parent link="right_finger5_link3" /><child link="right_finger5_link4" /><origin xyz="0 0 0.0295" rpy="0 0.00162123 0" /><axis xyz="0 1 0" /><limit lower="-0.469921" upper="1.57188" effort="2.0" velocity="3.14" /></joint>
+</robot>

@@ -1,0 +1,68 @@
+--- a/dexbench/ego_qp.py
++++ b/dexbench/ego_qp.py
+@@ -1,6 +1,6 @@
+ """Opt-in motion requests for onboard trials. No simulator state or object IDs."""
+ 
+-from dataclasses import dataclass, replace
++from dataclasses import dataclass
+ from time import perf_counter_ns
+ 
+ from tpg.reach.neck import NeckGeometry
+@@ -10,16 +10,8 @@
+ @dataclass(frozen=True)
+ class Planner:
+   mode: str
+-  wrap_mm: int | None = None
+-  winner_only: bool = False
+ 
+   def __post_init__(self):
+-    if type(self.winner_only) is not bool or (self.winner_only and self.mode != "adaptive"):
+-      raise ValueError("Only automatic selection can prune motion alternatives")
+-    if self.wrap_mm is not None and (
+-      self.mode != "guarded" or type(self.wrap_mm) is not int or not 12 <= self.wrap_mm <= 40
+-    ):
+-      raise ValueError("Expected guarded pre-grasp aperture between 12 and 40 mm")
+     if self.mode not in ("agent", "adaptive", "guarded", "carry", "approach"):
+       raise ValueError("Unknown QP planner")
+ 
+@@ -32,7 +24,7 @@
+     return self.mode != "approach"
+ 
+ 
+-def preview(pipe, q, target, centre, fixtures, compliant, feedback, *, winner_only=False):
++def preview(pipe, q, target, centre, fixtures, compliant, feedback):
+   """Snapshot feedback once. The virtual robot never issues commands or reads the live robot."""
+   ctrl = pipe.reach
+   sample = feedback()
+@@ -48,8 +40,6 @@
+       fixtures,
+       approach=pipe.cfg.approach,
+       overrides=pipe.cfg.approach_overrides,
+-      winner_only=winner_only,
+-      compliant_lift=compliant,
+     )
+   finally:
+     ctrl.neck_geometry = None
+@@ -77,22 +67,6 @@
+ def geometry(ctrl, feedback, report, *, taper):
+   ctrl.neck_geometry = NeckGeometry(ctrl, feedback, report.setdefault("neck", {}))
+   ctrl.tip_reserve = TipReserve() if taper else None
+-
+-
+-def narrow(ctrl, wrap_mm):
+-  """Screen tighter finger targets without changing contacts or the learned close."""
+-  ctrl.p = replace(
+-    ctrl.p,
+-    neighbour_standoff=True,
+-    neighbour_fingertips=True,
+-    margin_neighbour_tip=max(
+-      0.001,
+-      ctrl.p.margin_neighbour_tip
+-      or (ctrl.p.margin_neighbour if ctrl.p.neighbour_fingertips else 0.0),
+-    ),
+-    wrap_retreat_cap=wrap_mm * 0.001,
+-  )
+-  ctrl.tip_reserve = TipReserve(6.0, 8.0)
+ 
+ 
+ def instrument_carry(mover, report, *, stable):

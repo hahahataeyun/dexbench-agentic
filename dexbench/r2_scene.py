@@ -23,6 +23,9 @@ def fixtures(root):
   from scene_boxes import boxes_from_points
 
   root = Path(root)
+  frozen = root / "fixtures.json"
+  if frozen.is_file():
+    return json.loads(frozen.read_text())
   with np.load(root / "scene_points.npz", allow_pickle=False) as data:
     names, label, points = data["names"], data["label"], data["points"]
   static = fixed_points(names)[label]

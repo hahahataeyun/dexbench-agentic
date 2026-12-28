@@ -1,0 +1,22 @@
+--- a/dexbench/retail_ego_sim.py
++++ b/dexbench/retail_ego_sim.py
+@@ -189,10 +189,6 @@
+     score_state(u, path / "initial.json", names)
+     if bridge is None:
+       bridge = install(io, out, lambda *msg: print(*msg, flush=True))
+-    if os.getenv("TPG_QP_CONTACT_AUDIT") == "1":
+-      from ego_contact_log import ContactLog
+-
+-      bridge.contact_log = ContactLog(bridge.native.model)
+     wait()  # Prime the interpolation history with one native command at rest.
+     io.native_arm_ramp = True
+     setup = time.monotonic() - started
+@@ -219,8 +215,6 @@
+     io.native_arm_ramp = False
+     if bridge is not None:
+       bridge.restore()
+-  if bridge.contact_log is not None:
+-    bridge.contact_log.save(path)
+   score_state(u, path / "judge.json", names)
+   if trace:
+     ts, q, p = zip(*trace, strict=True)

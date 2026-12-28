@@ -1,0 +1,38 @@
+--- a/dexbench/ego_view_study.py
++++ b/dexbench/ego_view_study.py
+@@ -61,17 +61,11 @@
+ 
+ 
+ def study(raw):
+-  from ego_qp import Planner
+-
+   rows = json.loads(raw)
+   if not isinstance(rows, list) or not 1 <= len(rows) <= 50:
+     raise ValueError("Use a list of 1 to 50 reach intents")
+   return [
+-    Planner(r["planner"], r.get("wrap_mm"), r.get("winner_only", False))
+-    if isinstance(r, dict) and set(r) in ({"planner"}, {"planner", "wrap_mm"}, {"planner", "winner_only"})
+-    else Menu(r["agent"])
+-    if isinstance(r, dict) and set(r) == {"agent"}
+-    else Intent.parse(r)
++    Menu(r["agent"]) if isinstance(r, dict) and set(r) == {"agent"} else Intent.parse(r)
+     for r in rows
+   ]
+ 
+@@ -96,15 +90,13 @@
+   )
+   if not instrument:
+     return
+-  stats = report["reach_qp"] = dict(steps=0, unsolved=0, times_ms=[], solve_ms=[], tightest={})
++  stats = report["reach_qp"] = dict(steps=0, unsolved=0, times_ms=[], tightest={})
+   step = controller.step
+ 
+   def measure(q, target):
+     t = perf_counter_ns()
+     velocity, status = step(q, target)
+     stats["times_ms"].append(round((perf_counter_ns() - t) * 1e-6, 4))
+-    if controller._held[0] == 0:
+-      stats["solve_ms"].append(stats["times_ms"][-1])
+     if status.target is not None:
+       stats["steps"] += 1
+       stats["unsolved"] += int(not controller.last_solve[0])

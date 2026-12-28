@@ -1,5 +1,7 @@
 # Reproduction scope
 
+For the complete DB-R1, DB-R2 and DB-R3 simulator workflow, use the [Isaac guide](isaac.md).
+
 The CPU examples exercise the original QP, policy inference, and robot dynamics with known object geometry and poses. No recorded joint trajectory drives the examples. The two table objects are procedural meshes with a single convex collision shape. The moving example prescribes the cube pose during the first five seconds, then releases it to physics.
 
 ## Reference checks

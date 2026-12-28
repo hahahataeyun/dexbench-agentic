@@ -1,0 +1,64 @@
+--- a/src/tpg/reach/controller.py
++++ b/src/tpg/reach/controller.py
+@@ -154,7 +154,6 @@
+   far_speed_full: float = 0.22  # [m] full multiplier beyond this distance
+ 
+   neighbour_standoff: bool = False  # shorten individual pre-grasp offsets only in clutter
+-  wrap_retreat_cap: float | None = None  # optional tighter pre-grasp aperture in constrained space [m]
+   pinch_standoff: float = 0.0  # blend nominal offsets toward the width-specific Wuji pad retreat
+   thumb_pad_weight: float = 0.0  # tangential centring relative to the unit fingertip position cost
+   wrist_flex_deg: float | None = None  # RB right_arm_5 soft preference during approach
+@@ -168,9 +167,6 @@
+   def __post_init__(self):
+     if type(self.thumb_pad_weight) not in (float, int) or not 0 <= self.thumb_pad_weight <= 2:
+       raise ValueError("thumb_pad_weight must be a number in [0, 2]")
+-    if self.wrap_retreat_cap is not None and (type(self.wrap_retreat_cap) not in (int, float)
+-                                               or not .006 <= self.wrap_retreat_cap <= WRAP_STANDOFF):
+-      raise ValueError("Expected wrap retreat in [6, 40] mm")
+     if type(self.pinch_standoff) not in (float, int) or not 0 <= self.pinch_standoff <= 1:
+       raise ValueError("pinch_standoff must be a number in [0, 1]")
+     if self.wrist_flex_deg is not None and (
+@@ -678,8 +674,6 @@
+     self.q_max = np.concatenate([arm_hi, hand_hi])
+     self.a_max = np.concatenate([np.full(self.n_arm, self.p.arm_acc_max), np.full(12, self.p.hand_acc_max)])
+     self._qdot_prev = np.zeros(self.n)
+-    self.tip_reserve = None
+-    self.neck_geometry = None
+     self.reach_view = None
+     self._q_arm_ref = None
+     self._box_cache = {}
+@@ -902,13 +896,9 @@
+       scene.set_object_pose(self.model, self.data, T_object)
+     mujoco.mj_kinematics(self.model, self.data)
+     mujoco.mj_comPos(self.model, self.data)
+-    if self.neck_geometry is not None:
+-      self.neck_geometry.update(self.data)
+ 
+   def _standoff(self, target, rotation):
+     offsets = np.array([THUMB_STANDOFF, WRAP_STANDOFF, WRAP_STANDOFF])
+-    if self.p.wrap_retreat_cap is not None:
+-      offsets[1:] = self.p.wrap_retreat_cap
+     if self.p.pinch_standoff:
+       # Training selects the open hand by thumb-to-wrap midpoint distance.
+       # Use its pad retreat as a length prior along the individual contact
+@@ -1087,11 +1077,7 @@
+     for entry in self.hand_points + self.arm_points + self.upper_arm_points if p.boxes else ():
+       body, pts, radius = wp(entry)
+       margin = p.margin_tip_ground if body in tip_bodies else p.margin_ground
+-      if body in tip_bodies and self.tip_reserve is not None:
+-        margin = max(margin, self.tip_reserve.current)
+       sphere = sphere_of(entry)
+-      if self.neck_geometry is not None:
+-        radius += self.neck_geometry.sweep.get(body, 0.)
+       if legacy:
+         hits = ((k, d, normal, j) for k in boxes.near(sphere[0], sphere[1], p.dist_max + radius)
+                 for d, normal, j in _oriented_box_rows(pts, p.boxes[k][:3], p.dist_max + radius, sphere=sphere))
+@@ -1333,8 +1319,6 @@
+       self.reach_view.add(self, q, T_object, H, g)
+ 
+     # Constraints: distances, then joint limits and velocity limits as bounds on qdot.
+-    if self.tip_reserve is not None:
+-      self.tip_reserve.update(err)
+     rows, dists, margins = self._distance_rows(T_object)
+     self._last_rows = (list(self.row_labels), list(dists), list(margins))  # (diagnosis: tightest_rows)
+     lower = np.maximum(-self.v_max, (self.q_min - q) / p.horizon)

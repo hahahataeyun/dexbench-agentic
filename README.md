@@ -1,12 +1,14 @@
 # DexBench Agentic
 
-**Choose a grasp, reach around obstacles, and transfer control between a learned hand policy and a velocity QP.** Run the robot locally with the supplied weights. The examples use CPU MuJoCo, RB-Y1M's right arm and torso, and a right Wuji Hand 1.
+**Choose a grasp, reach around obstacles, and transfer control between a learned hand policy and a velocity QP.** Run the robot locally with the supplied weights. The CPU examples use MuJoCo, RB-Y1M's right arm and torso, and a right Wuji Hand 1.
+
+**[Run the full Isaac DexBench retail experiments →](docs/isaac.md)** Download the pinned benchmark separately, build the dual Wuji 1 robot, then replay recorded decisions or run the live agent. The [study manifest](isaac/study.json) covers 162 original trials across DB-R1, DB-R2 and DB-R3, including failures.
 
 ![RB-Y1M reaching over two walls to grasp and lift a cube in MuJoCo](docs/obstacle.gif)
 
 The animation shows the default obstacle run. The controller receives both wall boxes. Try the same scene with `--unaware` to see what happens when those constraints are missing.
 
-## Run from a clean checkout
+## Run the CPU examples from a clean checkout
 
 Tested on Linux x86-64 with Python 3.11, [uv](https://docs.astral.sh/uv/), and g++ with C++17 support. The geometry backend compiles a shared library on first use in each process. The headless examples require no display, GPU, Isaac installation or model account.
 
@@ -59,10 +61,11 @@ Use `STOP` to end an episode. The example pauses simulation while waiting. [Agen
 | [Reach](src/tpg/reach/controller.py) and [preview](src/tpg/reach/preview.py) | Solve constrained joint velocities and compare candidate postures |
 | [V2 controller](src/tpg/deploy/grasp_core_v2.py) and [carton controller](src/tpg/deploy/dex_carton_policy.py) | Close the hand and maintain a grip |
 | [Carry](src/tpg/reach/carry.py) and [Mover](src/tpg/deploy/move.py) | Control the object frame, monitor drift, move to a goal and release |
-| [Retail helpers](dexbench) | Agent menus, view preferences, support monitoring and payload clearance |
+| [Isaac retail pipeline](dexbench) | Stereo sensing, agent menus, view preferences, control and task checks |
+| [Study runner](scripts/isaac_study.py) | Restore batch-specific settings and run recorded or live decisions |
 | [Tests](tests) | QP checks, model integrity, physical rollouts and stop handling |
 
-The original R1/R2 retail trials used the V2 policy. R3 used a separate Dexonomy-based candidate library and carton controller. This release reproduces those controller paths on small standalone scenes. Full Isaac Arena layouts, camera perception, live model calls, training data, benchmark scoring and hardware drivers are outside this release. The left arm and head are parked in the CPU demos. The mount and thresholds are simulation settings.
+The original R1/R2 retail trials used the V2 policy. R3 used a separate Dexonomy-based candidate library and carton controller. The CPU demos park the left arm and head. The [Isaac setup](docs/isaac.md) uses moving head stereo, a parked left arm and task-specific placement checks. The repository contains simulation code and controller inputs. Download the upstream assets and evaluation files separately. Our modified robot and reset suite have no official leaderboard score.
 
 ## Verify and render
 

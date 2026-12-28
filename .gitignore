@@ -14,3 +14,4 @@ logs/
 .env.*
 MUJOCO_LOG.TXT
 .DS_Store
+/assets/robot_urdf/

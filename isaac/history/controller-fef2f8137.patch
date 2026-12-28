@@ -1,0 +1,29 @@
+--- a/src/tpg/reach/controller.py
++++ b/src/tpg/reach/controller.py
+@@ -154,7 +154,6 @@
+   far_speed_full: float = 0.22  # [m] full multiplier beyond this distance
+ 
+   neighbour_standoff: bool = False  # shorten individual pre-grasp offsets only in clutter
+-  wrap_retreat_cap: float | None = None  # optional tighter pre-grasp aperture in constrained space [m]
+   pinch_standoff: float = 0.0  # blend nominal offsets toward the width-specific Wuji pad retreat
+   thumb_pad_weight: float = 0.0  # tangential centring relative to the unit fingertip position cost
+   wrist_flex_deg: float | None = None  # RB right_arm_5 soft preference during approach
+@@ -168,9 +167,6 @@
+   def __post_init__(self):
+     if type(self.thumb_pad_weight) not in (float, int) or not 0 <= self.thumb_pad_weight <= 2:
+       raise ValueError("thumb_pad_weight must be a number in [0, 2]")
+-    if self.wrap_retreat_cap is not None and (type(self.wrap_retreat_cap) not in (int, float)
+-                                               or not .006 <= self.wrap_retreat_cap <= WRAP_STANDOFF):
+-      raise ValueError("Expected wrap retreat in [6, 40] mm")
+     if type(self.pinch_standoff) not in (float, int) or not 0 <= self.pinch_standoff <= 1:
+       raise ValueError("pinch_standoff must be a number in [0, 1]")
+     if self.wrist_flex_deg is not None and (
+@@ -907,8 +903,6 @@
+ 
+   def _standoff(self, target, rotation):
+     offsets = np.array([THUMB_STANDOFF, WRAP_STANDOFF, WRAP_STANDOFF])
+-    if self.p.wrap_retreat_cap is not None:
+-      offsets[1:] = self.p.wrap_retreat_cap
+     if self.p.pinch_standoff:
+       # Training selects the open hand by thumb-to-wrap midpoint distance.
+       # Use its pad retreat as a length prior along the individual contact

@@ -1,0 +1,20 @@
+--- a/src/tpg/reach/carry.py
++++ b/src/tpg/reach/carry.py
+@@ -253,8 +253,6 @@
+     self.d.qpos[self.arm_adr], self.d.qpos[self.hand_adr] = q_arm, q_hand
+     mujoco.mj_kinematics(self.m, self.d)
+     mujoco.mj_comPos(self.m, self.d)
+-    if getattr(self.r, "neck_geometry", None) is not None:
+-      self.r.neck_geometry.update(self.d)
+ 
+   def palm_pose(self, q_arm, q_hand) -> np.ndarray:
+     self._set(q_arm, q_hand)
+@@ -361,8 +359,6 @@
+       scene_boxes = _box_scene(self._box_cache, self.boxes, self.qp_backend)
+     for (body, pts, radius), entry in sets if self.boxes else ():
+       is_object = entry is None
+-      if not is_object and getattr(self.r, "neck_geometry", None) is not None:
+-        radius += self.r.neck_geometry.sweep.get(body, 0.)
+       if not is_object and not legacy and self._arm_bounds is not None:
+         # Rigid samples are immutable, like the local AABBs in _ArmBounds. Recompute
+         # for replaced entries, including multiple sample sets on the same body.
